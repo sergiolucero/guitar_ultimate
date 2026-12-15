@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# App cache
+.ugcache/
+
+# Output documents
+*.docx
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
